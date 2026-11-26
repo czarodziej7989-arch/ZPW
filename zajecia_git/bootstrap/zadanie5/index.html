@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js" integrity="sha256-OaVG6prZf4v69dPg6PhVattBXkcOWQB62pdZ3ORyrao=" crossorigin="anonymous"></script>
+    <meta charset="UTF-8">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<style>
+</style>
+<script>
+    $(function(){
+        $("#btnclose").on("click", function(){
+            $(".alert ").slideToggle();
+        })
+    });
+</script>
+<body>
+<div class="container">
+    <div class="container-fluid bg-dark text-white py-3" >
+        <h1>Schronisko „Łapa”</h1><br>
+        <p>kKazde zwierze potrzebuje domu</p>
+        <nav style="--bs-breadcrumb-divider: '>';" aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="#">Strona Główna</a></li>
+    <li class="breadcrumb-item"><a href="#">Adopcja</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Zwierzeta do adopcji</li>
+  </ol>
+</nav>
+    </div>
+    <div class="alert alert-warning" >
+        <b>24-27 grudnia nie czyne czy cos</b>
+<button type="button" class="btn-close" id="btnclose"aria-label="Close"></button>
+
+    </div>
+    <div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="..." class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="..." class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="..." class="d-block w-100" alt="...">
+    </div>
+  </div>
+</div>
+    <div id="carouselExample" class="carousel slide">
+          <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="parrot-9295172_640.jpg" style="width: 100%; height: 300px;" alt="...">
+      <h5 class="carousel-caption">Adoptuj, nie kupuj</h5>
+    </div>
+    <div class="carousel-item">
+      <img src="thumb_page_37e0c452232144d28b4c41e0a3419def.jpg" style="width: 100%; height: 300px;" alt="...">
+      <h5 class="carousel-caption">Adoptuj, nie kupuj</h5>
+    </div>
+    <div class="carousel-item">
+      <img src="George_Floyd.png" style="width: 100%; height: 300px;" alt="...">
+      <h5 class="carousel-caption">Adoptuj, nie kupuj</h5>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+</div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
